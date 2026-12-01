@@ -1,1 +1,2 @@
-nsole.log(value);
+s.json();
+  })
