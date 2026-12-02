@@ -7,16 +7,14 @@ async function getJoke() {
   console.log("Fetching a random joke...");
 
   try {
-    const response = await fetch(
-      "https://official-joke-api.appspot.com/random_joke",
+    const res = await fetch(
+      "https://v2.jokeapi.dev/joke/Programming?safe-mode&type=twopart",
     );
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-    const data = await response.json();
+    const data = await res.json();
+    if (!data.error) console.log(data.joke);
 
-    setUpText.innerHTML = data.setup;
-    punchlineText.innerHTML = data.punchline;
+    setUpText.innerText = data.setup;
+    punchlineText.innerText = data.delivery;
   } catch (err) {
     setUpText.innerHTML = "Failed to load joke.";
     console.error(err);
