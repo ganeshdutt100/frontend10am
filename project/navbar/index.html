@@ -8,6 +8,10 @@
       * {
         margin: 0;
         padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        overflow-x: hidden;
       }
       nav {
         display: flex;
@@ -16,28 +20,34 @@
         background-color: #0f172a;
         color: white;
         padding: 20px;
-        /* position: relative; */
+        position: relative;
+      }
+      .bar {
+        cursor: pointer;
       }
       .phone-links {
-        /* display: none; */
         background-color: #0f172a;
-        /* margin-top: 100px; */
         position: absolute;
-        right: 100%;
-        top: 10%;
+        right: -100%;
+        top: 100%;
         width: 30%;
-        height: 100%;
+        height: 100vh;
         display: flex;
         flex-direction: column;
         gap: 20px;
         align-items: center;
         list-style: none;
+        transition: all 0.5s ease-in-out;
       }
-      nav:hover .phone-links {
+      .phone-links.active {
         right: 0;
       }
+      /* nav:hover .phone-links {
+        right: 0;
+      } */
       .nav-links {
         display: none;
+        list-style: none;
       }
       @media only screen and (min-width: 568px) {
         .nav-links {
@@ -45,7 +55,7 @@
           gap: 20px;
         }
         .bar {
-          display: block;
+          display: none;
         }
         .phone-links {
           display: none;
@@ -56,13 +66,16 @@
   <body>
     <nav>
       <div class="logo">logo</div>
-      <div class="bar">⏸️</div>
-      <ul class="phone-links">
+      <div class="bar" id="bar">☰</div>
+
+      <!-- mobile links -->
+      <ul class="phone-links" id="phone-links">
         <li>Home</li>
         <li>About</li>
         <li>Contact</li>
         <li>Project</li>
       </ul>
+      <!-- Desktop links  -->
       <ul class="nav-links">
         <li>Home</li>
         <li>About</li>
@@ -70,6 +83,13 @@
         <li>Project</li>
       </ul>
     </nav>
-    <script src="./main.js"></script>
+    <script>
+      const bar = document.getElementById("bar");
+      const phoneLinks = document.getElementById("phone-links");
+      //
+      bar.addEventListener("click", () => {
+        phoneLinks.classList.toggle("active");
+      });
+    </script>
   </body>
 </html>
