@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0f172a;
+        color: white;
+        padding: 20px;
+        /* position: relative; */
+      }
+      .phone-links {
+        /* display: none; */
+        background-color: #0f172a;
+        /* margin-top: 100px; */
+        position: absolute;
+        right: 100%;
+        top: 10%;
+        width: 30%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        list-style: none;
+      }
+      nav:hover .phone-links {
+        right: 0;
+      }
+      .nav-links {
+        display: none;
+      }
+      @media only screen and (min-width: 568px) {
+        .nav-links {
+          display: flex;
+          gap: 20px;
+        }
+        .bar {
+          display: block;
+        }
+        .phone-links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="logo">logo</div>
+      <div class="bar">⏸️</div>
+      <ul class="phone-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+        <li>Project</li>
+      </ul>
+      <ul class="nav-links">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+        <li>Project</li>
+      </ul>
+    </nav>
+    <script src="./main.js"></script>
+  </body>
+</html>
