@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script
+      type="text/javascript"
+      src="/___vscode_livepreview_injected_script"
+    ></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Category Filter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- 5 Filter List Items -->
+      <ul class="filter-list">
+        <li class="filter-btn active" data-filter="all">All</li>
+        <li class="filter-btn" data-filter="laptop">Laptop</li>
+        <li class="filter-btn" data-filter="mobile">Mobile</li>
+        <li class="filter-btn" data-filter="watch">Watch</li>
+        <li class="filter-btn" data-filter="headphones">Headphones</li>
+      </ul>
+
+      <!-- Data Cards -->
+      <div class="items-grid">
+        <div class="card" data-category="laptop">
+          <h3>MacBook Air M2</h3>
+          <span>Laptop</span>
+        </div>
+
+        <div class="card" data-category="mobile">
+          <h3>iPhone 15</h3>
+          <span>Mobile</span>
+        </div>
+
+        <div class="card" data-category="watch">
+          <h3>Apple Watch Series 9</h3>
+          <span>Watch</span>
+        </div>
+
+        <div class="card" data-category="laptop">
+          <h3>Dell XPS 13</h3>
+          <span>Laptop</span>
+        </div>
+
+        <div class="card" data-category="headphones">
+          <h3>Sony WH-1000XM5</h3>
+          <span>Headphones</span>
+        </div>
+
+        <div class="card" data-category="mobile">
+          <h3>Samsung Galaxy S24</h3>
+          <span>Mobile</span>
+        </div>
+
+        <div class="card" data-category="watch">
+          <h3>Samsung Galaxy Watch 6</h3>
+          <span>Watch</span>
+        </div>
+
+        <div class="card" data-category="headphones">
+          <h3>Boat Rockerz 450</h3>
+          <span>Headphones</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const cards = document.querySelectorAll(".card");
+
+      console.log(filterButtons);
+    </script>
+  </body>
+</html>
