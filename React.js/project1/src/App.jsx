@@ -1,10 +1,12 @@
 import "./App.css";
 import { UseState1 } from "./components/UseState1";
+import { UseState2 } from "./components/UseState2";
 
 function App() {
   return (
     <>
-      <UseState1 />
+      {/* <UseState1 /> */}
+      <UseState2 />
     </>
   );
 }
