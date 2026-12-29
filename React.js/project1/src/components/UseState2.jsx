@@ -17,6 +17,8 @@ export const UseState2 = () => {
     >
       <h1>{isOn ? "Bulb on" : "Bulb Off"}</h1>
       <button onClick={() => setIsOn(!isOn)}>{isOn ? "OFF" : "ON"}</button>
+
+      <input type="text" />
     </div>
   );
 };
