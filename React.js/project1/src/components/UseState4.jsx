@@ -10,7 +10,7 @@ const UseState4 = () => {
         placeholder="enter your value "
         value={input}
         onChange={(e) => setInput(e.target.value)}
-      />{" "}
+      />
       <br />
       {input}
       <p style={{ color: input.length >= maxLimit ? "red" : "green" }}>
